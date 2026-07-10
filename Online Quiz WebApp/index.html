@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<form name="quiz-submissions" data-netlify="true" hidden>
+    <input type="text" name="score">
+</form>
+<body>
+    <div id="start-screen" class="screen">
+    <h1>Welcome to the Ultimate Quiz!</h1>
+    <p>Test your general knowledge. 10 questions, 4 options</p>
+    
+    <div style="margin-bottom: 15px;">
+        <label for="student-name" style="display:block; margin-bottom: 5px; font-weight: bold;">Enter Your Name:</label>
+        <input type="text" id="student-name" placeholder="Type your name here..." required style="padding: 8px; width: 100%; max-width: 300px; border-radius: 4px; border: 1px solid #ccc; color: black;">
+    </div>
+
+    <button id="start-btn" class="btn">Start Quiz</button>
+</div>
+
+        <div id="quiz-screen" class="screen hide">
+            <div class="quiz-header">
+                <span id="progress">Question 1 of 10</span>
+                <div class="progress-bar-container">
+                    <div id="progress-bar"></div>
+                </div>
+            </div>
+            <h2 id="question-text">Question text goes here?</h2>
+            <div id="options-container" class="options-grid">
+                </div>
+            <button id="next-btn" class="btn hide">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="screen hide">
+            <h2>Quiz Completed!</h2>
+            <div class="score-display">
+                <span id="final-score">0/10</span>
+                <span id="percentage">0%</span>
+            </div>
+            <p id="feedback-msg">Keep practicing!</p>
+            <button id="restart-btn" class="btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
